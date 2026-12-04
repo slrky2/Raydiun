@@ -30,12 +30,9 @@ Build **Raydiun** (working name), an offline-first iPhone + Apple Watch strength
 - Python ML research: `ml/` with pinned environment, scripts, reproducible splits, model evaluation and Core ML export. Dataset coverage must be **maximized experimentally, not assumed**: audit all eligible class labels, create a coverage matrix, train and measure per class, and gate automatic logging per validated class.
 
 ## Architecture boundaries
-- `Shared/Domain/`: platform-agnostic domain types, state machine, algorithms, contracts. No UI, `HealthKit`, `CoreMotion`, or platform-specific dependencies in pure unit-test modules.
-- `iOS/`: SwiftUI screens, iPhone persistence, planning, charts and sync adapter.
-- `Watch/`: workout lifecycle, motion acquisition, local detection pipeline, Watch UI and haptics.
-- `Shared/Infrastructure/`: sync messages, serialization, storage adapters, time services.
-- `ml/`: exploratory research and reproducible model artifacts. No downloaded dataset is committed by default.
-- `Tests/`: deterministic unit, integration, replay and performance tests.
+Follow the [source layout in docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#source-layout) when adding or moving code. Keep feature-specific UI with its feature, reusable iPhone UI in `iOS/UI/`, and platform-independent workout rules in `Shared/Domain/`. Update Xcode target membership with file moves and additions.
+
+Keep offline ML research under `ml/` and commit its reproducible scripts and configuration. Downloaded datasets stay out of Git.
 
 ## Non-negotiable behavior
 - Workout planner does **not** force a fixed order. Plan membership adjusts classification priors; never overrides clear contrary sensor evidence. Manual selection always available.
