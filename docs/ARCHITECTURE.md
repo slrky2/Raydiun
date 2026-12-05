@@ -2,6 +2,23 @@
 
 **Physical test baseline:** Apple Watch SE (2nd generation, 2022) with S8 SiP; test on-device Core Motion and HealthKit workout behavior, real sampling rate, rest haptics, and battery. No dependency on ECG, temperature sensor, newer Watch gestures, or Apple Intelligence.
 
+## Source layout
+
+| Path | Responsibility |
+| --- | --- |
+| `Shared/Domain/` | Platform-independent workout models, events, and rules. Keep this code free of SwiftUI and device APIs so the Swift package can test it. |
+| `Shared/Infrastructure/` | Shared serialization and sync adapters when both apps need them. Keep hardware access with its platform. |
+| `iOS/App/` | App entry point, store creation, lifecycle, and top-level navigation. |
+| `iOS/Features/<Feature>/` | Feature screens and their interaction logic. Keep a view or helper with its feature until another feature needs it. |
+| `iOS/Data/` | On-device stores, serialization, migrations, and persistence. Keep stored data and workout behavior compatible across the two iPhone designs. |
+| `iOS/UI/` | Reusable iPhone styles and controls, such as the palette, buttons, and view modifiers. |
+| `Watch/` | Watch screens and device-specific session, motion, haptic, and sync adapters as they are implemented. |
+| `Tests/` | Domain tests for workout rules, integration tests for storage and synchronization, and UI tests for user journeys. |
+
+Use `main` as the shared behavior baseline. Land shared fixes there first and bring them into `forge-v4-iphone` in small changes. Keep presentation changes on the branch for the design they affect. When a Forge feature changes what gets saved or how workouts behave, review that behavior before bringing it into the baseline.
+
+When moving or adding Swift files, update their Xcode target membership and run the existing domain tests and iPhone and Watch build checks. Review file placement with the change. The build checks verify target membership and compilation.
+
 ## Reference architecture
 ```text
 Watch SwiftUI

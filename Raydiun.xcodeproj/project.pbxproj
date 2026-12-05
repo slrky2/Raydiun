@@ -16,6 +16,7 @@
 		A0000000000000000000000A /* Shared/UI/EmptyScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000003 /* Shared/UI/EmptyScreen.swift */; };
 		A0000000000000000000000D /* Watch/Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000006 /* Watch/Resources/Assets.xcassets */; };
 		A00000000000000000000017 /* iOS/App/RaydiunApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* iOS/App/RaydiunApp.swift */; };
+		D25B94B8A17B46B6A0D67E62 /* iOS/UI/RaydiunStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = D25B94B8A17B46B6A0D67E61 /* iOS/UI/RaydiunStyles.swift */; };
 		A00000000000000000000018 /* Shared/Domain/WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000001 /* Shared/Domain/WorkoutModels.swift */; };
 		A00000000000000000000019 /* Shared/Domain/WorkoutEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000002 /* Shared/Domain/WorkoutEvent.swift */; };
 		A0000000000000000000001A /* Shared/UI/EmptyScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000003 /* Shared/UI/EmptyScreen.swift */; };
@@ -75,6 +76,7 @@
 		A00000000000000000000006 /* Watch/Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Watch/Resources/Assets.xcassets; sourceTree = "<group>"; };
 		A00000000000000000000014 /* Raydiun.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Raydiun.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A00000000000000000000015 /* iOS/App/RaydiunApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOS/App/RaydiunApp.swift; sourceTree = "<group>"; };
+		D25B94B8A17B46B6A0D67E61 /* iOS/UI/RaydiunStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOS/UI/RaydiunStyles.swift; sourceTree = "<group>"; };
 		A00000000000000000000016 /* iOS/Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = iOS/Resources/Assets.xcassets; sourceTree = "<group>"; };
 		A00000000000000000000026 /* RaydiunUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = RaydiunUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A00000000000000000000027 /* Tests/UITests/NavigationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/UITests/NavigationTests.swift; sourceTree = "<group>"; };
@@ -126,6 +128,7 @@
 			isa = PBXGroup;
 			children = (
 				A00000000000000000000015 /* iOS/App/RaydiunApp.swift */,
+				D25B94B8A17B46B6A0D67E61 /* iOS/UI/RaydiunStyles.swift */,
 				B10000000000000000000001 /* iOS/Features/Templates/WorkoutTemplatesView.swift */,
 				B10000000000000000000003 /* iOS/Features/Exercises/ExerciseLibraryView.swift */,
 				B10000000000000000000004 /* iOS/Features/Today/TodayView.swift */,
@@ -317,6 +320,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A00000000000000000000017 /* iOS/App/RaydiunApp.swift in Sources */,
+				D25B94B8A17B46B6A0D67E62 /* iOS/UI/RaydiunStyles.swift in Sources */,
 				B20000000000000000000001 /* iOS/Features/Templates/WorkoutTemplatesView.swift in Sources */,
 				B20000000000000000000003 /* iOS/Features/Exercises/ExerciseLibraryView.swift in Sources */,
 				B20000000000000000000004 /* iOS/Features/Today/TodayView.swift in Sources */,
